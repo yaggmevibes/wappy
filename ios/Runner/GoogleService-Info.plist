@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>191010519836-bp0hp442cfjqb9mjbe5oru6vtt53spj0.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.191010519836-bp0hp442cfjqb9mjbe5oru6vtt53spj0</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>191010519836-inoas22vku9imcd8mbumorpm8cm05q36.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCIWZb2P1EKMWPIeyGxeWu6dBSWF6A9v2A</string>
+	<key>GCM_SENDER_ID</key>
+	<string>191010519836</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.softvibeslab.wappy</string>
+	<key>PROJECT_ID</key>
+	<string>wappy-61val6</string>
+	<key>STORAGE_BUCKET</key>
+	<string>wappy-61val6.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:191010519836:ios:a59355c3acaaccbd57d8d9</string>
+	<key>DATABASE_URL</key>
+	<string>https://wappy-61val6-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
